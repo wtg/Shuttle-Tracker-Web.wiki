@@ -1,6 +1,4 @@
-# Components
-
-## AdvanceSettings.vue
+# AdvanceSettings.vue
 
 ### Props, Events, & Methods
 | **Prop name** | **Description** | **Default** |
@@ -16,7 +14,7 @@
 <br><br/>
 
 
-## Announcement.vue
+# Announcement.vue
 
 ### Props, Events, & Methods
 | **Prop name** | **Description** | **Default** |
@@ -38,7 +36,7 @@
 <br><br/>
 
 
-## ColorBlindIconModal.vue
+# ColorBlindIconModal.vue
 | **Method name** | **Description** | **Parameters** |
 | :--- | :--- | :--- |
 | `showModal()` | Shows the colorblind icon modal | `-` |
@@ -47,7 +45,7 @@
 <br><br/>
 
 
-## Schedule.vue
+# Schedule.vue
 
 ### Props, Events, & Methods
 | **Prop name** | **Description** | **Default** |
@@ -65,7 +63,7 @@
 <br><br/>
 
 
-## Settings.vue
+# Settings.vue
 
 ### Props, Events, & Methods
 | **Prop name** | **Description** | **Default** |
@@ -94,7 +92,7 @@
 <br><br/>
 
 
-## Status.vue
+# Status.vue
 
 ### Props, Events, & Methods
 | **Prop name** | **Description** | **Default** |
@@ -116,7 +114,7 @@
 <br><br/>
 
 
-## Tracker.vue
+# Tracker.vue
 
 ### Props, Events, & Methods
 | **Prop name** | **Description** | **Default** |

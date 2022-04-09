@@ -1,11 +1,11 @@
 # AdvanceSettings.vue
 
-### Props, Events, & Methods
+### Props
 | **Prop name** | **Description** | **Default** |
 | :--- | :--- | :--- |
 | `customAPI` | | | `''` |
 
-<br><br/>
+### Methods
 | **Method name** | **Description** | **Parameters** |
 | :--- | :--- | :--- |
 | `setBaseURL()` | | `-` |
@@ -16,7 +16,7 @@
 
 # Announcement.vue
 
-### Props, Events, & Methods
+### Props
 | **Prop name** | **Description** | **Default** |
 | :--- | :--- | :--- |
 | `updateOnNextInterval` | | `false` |
@@ -25,7 +25,7 @@
 | `rawUpdate` | Temporarily stores updated announcements | `[]` |
 | `raw` | | `[]` | 
 
-<br><br/>
+### Methods
 | **Method name** | **Description** | **Parameters** |
 | :--- | :--- | :--- |
 | `updateAnnouncements()` | Updates the announcements | `-` |
@@ -37,6 +37,7 @@
 
 
 # ColorBlindIconModal.vue
+### Methods
 | **Method name** | **Description** | **Parameters** |
 | :--- | :--- | :--- |
 | `showModal()` | Shows the colorblind icon modal | `-` |
@@ -47,14 +48,14 @@
 
 # Schedule.vue
 
-### Props, Events, & Methods
+### Props
 | **Prop name** | **Description** | **Default** |
 | :--- | :--- | :--- |
 | `schedules` | Array of schedules from server | `[]` |
 | `currentWeek` | Current week schedule from server | `placeholder` |
 | `currentSemester` | Name of the current semester | `Spring 2022` |
 
-<br><br/>
+### Methods
 | **Method name** | **Description** | **Parameters** |
 | :--- | :--- | :--- |
 | `getCurrentSemester()` | Gets the current semester from the server API | `-` |
@@ -65,7 +66,7 @@
 
 # Settings.vue
 
-### Props, Events, & Methods
+### Props
 | **Prop name** | **Description** | **Default** |
 | :--- | :--- | :--- |
 | `isCbMode` | Boolean for colorblind mode | `false` |
@@ -79,7 +80,7 @@
 | `advSettingsExplanation` | Message for advanced settings | `String` |
 
 
-<br><br/>
+### Methods
 | **Method name** | **Description** | **Parameters** |
 | :--- | :--- | :--- |
 | `setCbMode()` | Toggles color blind mode | `-` |
@@ -94,7 +95,7 @@
 
 # Status.vue
 
-### Props, Events, & Methods
+### Props
 | **Prop name** | **Description** | **Default** |
 | :--- | :--- | :--- |
 | `expanded` | | `false` |
@@ -104,8 +105,7 @@
 | `statusDescription` | String to highlight detailed server report | `String` |
 | `showStatus` | Boolean to show the status | `false` |
 
-
-<br><br/>
+### Methods
 | **Method name** | **Description** | **Parameters** |
 | :--- | :--- | :--- |
 | `toggleExpand()` | Toggles the list of all four different server statuses | `-` |
@@ -116,7 +116,7 @@
 
 # Tracker.vue
 
-### Props, Events, & Methods
+### Props
 | **Prop name** | **Description** | **Default** |
 | :--- | :--- | :--- |
 | `routesInterval` | For handling request failures | `Undefined` |
@@ -130,7 +130,7 @@
 | `showFSIcon` | Toggle showing FS icon | `true` |
 | `fullscreenDelay` | | `0` |
 
-<br><br/>
+### Methods
 | **Method name** | **Description** | **Parameters** |
 | :--- | :--- | :--- |
 | `isMobile()` | Checks if user is on mobile | `-` |

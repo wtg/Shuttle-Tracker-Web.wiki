@@ -51,9 +51,48 @@
 | :--- | :--- | :--- |
 | `resetAdvMode()` | Resets advanced mode | `-` |
 
+<br><br/>
+<br><br/>
+
+
+# Fullscrn_qrcode.vue
 
 <br><br/>
 <br><br/>
+
+
+# Header.vue
+
+<br><br/>
+<br><br/>
+
+
+# LogModal.vue
+### Methods
+| **Method name** | **Description** | **Parameters** |
+| :--- | :--- | :--- |
+| `showModal()` | Shows the log modal | `-` |
+| `hideModal()` | Hides the log modal | `-` |
+
+<br><br/>
+<br><br/>
+
+
+# Modal.vue
+### Methods
+| **Method name** | **Description** | **Parameters** |
+| :--- | :--- | :--- |
+| `showModal()` | Shows the modal | `-` |
+| `checkAnnouncementLen()` | Updates the modal's cached announcement length | `-` |
+
+<br><br/>
+<br><br/>
+
+# Progressbar.vue
+
+<br><br/>
+<br><br/>
+
 
 # Schedule.vue
 
@@ -97,6 +136,8 @@
 | `setHQData()` | Toggles dev mode | `-` |
 | `simulateAnnouncementBar()` | Toggles fake announcement | `-` |
 | `setAdvMode()` | Toggles advanced mode | `-` |
+| `showLogs()` | Shows the log modal | `-` |
+| `uploadLogs()` | Upload the recent logs to the server | `-` |
 
 <br><br/>
 <br><br/>

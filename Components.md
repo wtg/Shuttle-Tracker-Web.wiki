@@ -45,6 +45,15 @@
 <br><br/>
 <br><br/>
 
+# Copyright.vue
+### Methods
+| **Method name** | **Description** | **Parameters** |
+| :--- | :--- | :--- |
+| `resetAdvMode()` | Resets advanced mode | `-` |
+
+
+<br><br/>
+<br><br/>
 
 # Schedule.vue
 
